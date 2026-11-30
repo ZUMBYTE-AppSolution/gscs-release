@@ -1,13 +1,15 @@
 <p align="center"><img src="https://raw.githubusercontent.com/ZUMBYTE-AppSolution/gscs-release/main/assets/app-icon.svg" width="112" height="112" alt="GSCS app-icon"></p>
 <h1 align="center">GSCS · GameServer Control System</h1>
 <p align="center">Deine Gameserver. Ein Webinterface.</p>
-<p align="center"><a href="https://github.com/ZUMBYTE-AppSolution/gscs-release/releases/tag/v0.1.0-alpha.10">Herunterladen</a> · <a href="docs/START-HERE.md">Erste Schritte</a> · <a href="https://github.com/ZUMBYTE-AppSolution/gscs-deployment/wiki">Eigene Spielvorlagen</a> · <a href="https://www.zumbyte.de/support/">Support</a></p>
+<p align="center"><a href="https://github.com/ZUMBYTE-AppSolution/gscs-release/releases/tag/v0.1.0-alpha.11">Herunterladen</a> · <a href="docs/START-HERE.md">Erste Schritte</a> · <a href="https://github.com/ZUMBYTE-AppSolution/gscs-deployment/wiki">Eigene Spielvorlagen</a> · <a href="https://www.zumbyte.de/support/">Support</a></p>
 
 **GSCS** verwaltet Gameserver auf Windows- und Linux-Systemen über deinen Browser. Installiere Spiele aus dem Katalog, passe ihre Einstellungen an und behalte Status, Auslastung und Verbindungen im Blick. Ein Master verwaltet deine lokalen Server und zusätzliche Nodes. Für Kundenhosting stehen getrennte Zugänge, Ressourcenlimits und Bestellungen bereit.
 
-**Aktuell: Alpha 10.** Windows x64, Linux x64/ARM64 und Docker x64/ARM64. Die Laufzeiten für GSCS sind enthalten; ein SDK ist nicht erforderlich. Für SteamCMD und Wine/Proton wird x64 benötigt.
+**Aktuell: Alpha 11.** Windows x64, Linux x64/ARM64 und Docker x64/ARM64. Die Laufzeiten für GSCS sind enthalten; ein SDK ist nicht erforderlich. Für SteamCMD und Wine/Proton wird x64 benötigt.
 
 Kostenpflichtige GSCS-Lizenzen sind aktuell nicht erhältlich. Mit einem registrierten und bestätigten [Zumbyte-Konto](https://zumbyte.de/licenses/) kannst du im Einrichtungsassistenten eine **kostenlose Testlizenz für 90 Tage** aktivieren. Während der Alpha ist die Verlängerung um jeweils 90 Tage kostenlos. Ohne Lizenz steht ein Gameserver auf localhost zur Verfügung.
+
+Der Vorlagenkatalog prüft Downloads vor der Übernahme. Lokale Abweichungen lassen sich per Mehrfachauswahl als eigene Vorlagen behalten oder nach Bestätigung ersetzen. [Vorlagenupdates verwalten](docs/TEMPLATE-UPDATES.md).
 
 ## Einblicke
 
@@ -21,19 +23,21 @@ Kostenpflichtige GSCS-Lizenzen sind aktuell nicht erhältlich. Mit einem registr
 
 ![GSCS Konfiguration mit Suche, Kategorien und Feldgruppen](https://raw.githubusercontent.com/ZUMBYTE-AppSolution/gscs-release/main/assets/screenshots/configuration.png)
 
+![Vorlagenkatalog mit Auswahl für eigene Änderungen](https://raw.githubusercontent.com/ZUMBYTE-AppSolution/gscs-release/main/assets/screenshots/catalog-conflicts.png)
+
 Die Screenshots zeigen die Oberfläche mit Beispieldaten. Spielnamen und Bilder gehören ihren jeweiligen Rechteinhabern.
 
 ## Downloads
 
 | Installation | Paket |
 |---|---|
-| Windows x64 · Webinterface und lokaler Node | [Master für Windows](https://github.com/ZUMBYTE-AppSolution/gscs-release/releases/download/v0.1.0-alpha.10/GSCS-0.1.0-alpha.10-master-win-x64.zip) |
-| Linux x64 · Webinterface und lokaler Node | [Master für Linux x64](https://github.com/ZUMBYTE-AppSolution/gscs-release/releases/download/v0.1.0-alpha.10/GSCS-0.1.0-alpha.10-master-linux-x64.zip) |
-| Linux ARM64 · Webinterface und lokaler Node | [Master für Linux ARM64](https://github.com/ZUMBYTE-AppSolution/gscs-release/releases/download/v0.1.0-alpha.10/GSCS-0.1.0-alpha.10-master-linux-arm64.zip) |
-| Docker x64 | [Image-Archiv](https://github.com/ZUMBYTE-AppSolution/gscs-release/releases/download/v0.1.0-alpha.10/GSCS-0.1.0-alpha.10-docker-universal-linux-x64.tar.gz) · [Compose und Einrichtung](https://github.com/ZUMBYTE-AppSolution/gscs-release/releases/download/v0.1.0-alpha.10/GSCS-0.1.0-alpha.10-docker.zip) |
-| Docker ARM64 | [Image-Archiv für ARM64](https://github.com/ZUMBYTE-AppSolution/gscs-release/releases/download/v0.1.0-alpha.10/GSCS-0.1.0-alpha.10-docker-universal-linux-arm64.tar.gz) |
-| Unraid | [Vorlage, Kanalwahl und Installer](https://github.com/ZUMBYTE-AppSolution/gscs-release/releases/download/v0.1.0-alpha.10/GSCS-0.1.0-alpha.10-unraid-tools.zip) |
-| Weitere Nodes | [Node-Pakete für Windows und Linux](https://github.com/ZUMBYTE-AppSolution/gscs-release/releases/tag/v0.1.0-alpha.10) |
+| Windows x64 · Webinterface und lokaler Node | [Master für Windows](https://github.com/ZUMBYTE-AppSolution/gscs-release/releases/download/v0.1.0-alpha.11/GSCS-0.1.0-alpha.10-master-win-x64.zip) |
+| Linux x64 · Webinterface und lokaler Node | [Master für Linux x64](https://github.com/ZUMBYTE-AppSolution/gscs-release/releases/download/v0.1.0-alpha.11/GSCS-0.1.0-alpha.10-master-linux-x64.zip) |
+| Linux ARM64 · Webinterface und lokaler Node | [Master für Linux ARM64](https://github.com/ZUMBYTE-AppSolution/gscs-release/releases/download/v0.1.0-alpha.11/GSCS-0.1.0-alpha.10-master-linux-arm64.zip) |
+| Docker x64 | [Image-Archiv](https://github.com/ZUMBYTE-AppSolution/gscs-release/releases/download/v0.1.0-alpha.11/GSCS-0.1.0-alpha.10-docker-universal-linux-x64.tar.gz) · [Compose und Einrichtung](https://github.com/ZUMBYTE-AppSolution/gscs-release/releases/download/v0.1.0-alpha.11/GSCS-0.1.0-alpha.10-docker.zip) |
+| Docker ARM64 | [Image-Archiv für ARM64](https://github.com/ZUMBYTE-AppSolution/gscs-release/releases/download/v0.1.0-alpha.11/GSCS-0.1.0-alpha.10-docker-universal-linux-arm64.tar.gz) |
+| Unraid | [Vorlage, Kanalwahl und Installer](https://github.com/ZUMBYTE-AppSolution/gscs-release/releases/download/v0.1.0-alpha.11/GSCS-0.1.0-alpha.10-unraid-tools.zip) |
+| Weitere Nodes | [Node-Pakete für Windows und Linux](https://github.com/ZUMBYTE-AppSolution/gscs-release/releases/tag/v0.1.0-alpha.11) |
 
 Unter Windows **start-master.cmd**, unter Linux **bash start-master.sh** ausführen und die Einrichtung im Browser abschließen. Die Dienstinstaller fragen nach Master oder Node, lokaler Ausführung und Datenbank. Zufällige Datenbank-Zugangsdaten werden hinterlegt und am Ende ausgegeben. [Installation und Paketwahl](docs/INSTALLATION.md).
 
@@ -67,7 +71,7 @@ Hytale hat einen geführten Anmeldedialog mit Link, Gerätecode und Bestätigung
 - Fehlgeschlagene oder unterbrochene Entfernungen lassen sich mit derselben Auswahl erneut versuchen. Eintrag und Portzuweisungen bleiben bis zum erfolgreichen Abschluss erhalten. Verbliebene Spielprozesse lassen sich nach Namensbestätigung gezielt stoppen.
 - Unter **Entfernte Server** lassen sich Einstellungen und Backupzugriff wieder aufnehmen. Der ursprüngliche Node erhält neue Ports aus seinen Pools; der Server bleibt gestoppt. Gelöschte Spieldateien werden anschließend aus einem Backup wiederhergestellt oder neu installiert.
 
-[Versionshinweise zu Alpha 9](https://github.com/ZUMBYTE-AppSolution/gscs-release/releases/tag/v0.1.0-alpha.10) · [Entfernen und Wiederherstellen](docs/START-HERE.md#server-entfernen-und-wiederherstellen).
+[Versionshinweise zu Alpha 9](https://github.com/ZUMBYTE-AppSolution/gscs-release/releases/tag/v0.1.0-alpha.11) · [Entfernen und Wiederherstellen](docs/START-HERE.md#server-entfernen-und-wiederherstellen).
 
 ## Aus Alpha 8
 
